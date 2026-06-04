@@ -13,7 +13,7 @@ require (
 	github.com/kyoh86/nolint v0.0.1 // indirect
 	github.com/securego/gosec/v2 v2.7.0
 	golang.org/x/lint v0.0.0-20210508222113-6edffad5e616
-	golang.org/x/sys v0.0.0-20210514084401-e8d321eab015 // indirect
+	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
 	golang.org/x/tools v0.1.1
 	honnef.co/go/tools v0.1.4
 	mvdan.cc/gofumpt v0.1.1
